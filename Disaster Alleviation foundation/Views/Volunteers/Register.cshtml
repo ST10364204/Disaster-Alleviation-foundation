@@ -1,0 +1,24 @@
+﻿@model Disaster_Alleviation_foundation.Models.Volunteer
+
+@{
+    ViewData["Title"] = "Register Volunteer";
+}
+
+<h1>Register</h1>
+
+<h2>Volunteer Registration</h2>
+<form asp-action="Register" method="post">
+    <div>
+        <label>Full Name</label>
+        <input asp-for="FullName" />
+    </div>
+    <div>
+        <label>Phone</label>
+        <input asp-for="Phone" />
+    </div>
+    <div>
+        <label>Skills</label>
+        <input asp-for="Skills" />
+    </div>
+    <button type="submit">Register</button>
+</form>

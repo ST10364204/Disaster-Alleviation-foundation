@@ -1,0 +1,106 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+/* NGO Theme */
+:root {
+  --brand-primary: #2bb3c0; /* aqua */
+  --brand-secondary: #ffb703; /* sunflower */
+  --brand-accent: #fb8500; /* orange */
+  --brand-dark: #023047; /* deep blue */
+  --brand-light: #e6f7f9; /* soft aqua */
+}
+
+body {
+  background: linear-gradient(180deg, #ffffff 0%, var(--brand-light) 100%);
+  color: #163447;
+}
+
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 3px solid var(--brand-primary) !important;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  color: var(--brand-dark) !important;
+  letter-spacing: .5px;
+}
+
+.nav-link {
+  color: #245a73 !important;
+}
+.nav-link:hover {
+  color: var(--brand-accent) !important;
+}
+
+.btn-primary {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+}
+.btn-primary:hover {
+  background-color: #2197a2;
+  border-color: #2197a2;
+}
+
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #fff;
+}
+.btn-accent:hover {
+  background-color: #e27600;
+  border-color: #e27600;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+  color: #022a3a;
+  border-radius: 16px;
+  padding: 3rem;
+  box-shadow: 0 12px 24px rgba(2,48,71,.12);
+}
+.hero h1 {
+  font-weight: 800;
+}
+.hero p.lead {
+  font-size: 1.25rem;
+}
+
+.card {
+  border: 0;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(2,48,71,.08);
+}
+.card-header {
+  background-color: #fff;
+  border-bottom: 2px solid #eef2f5;
+  font-weight: 700;
+}
+.card-cta {
+  border-left: 6px solid var(--brand-secondary);
+}
+
+.footer {
+  background: #ffffff;
+  border-top: 3px solid var(--brand-primary);
+}

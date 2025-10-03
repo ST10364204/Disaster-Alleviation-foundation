@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="hero mb-4">
+    <h1 class="mb-3">Together, we bring relief and hope</h1>
+    <p class="lead mb-4">Join Disaster Alleviation Foundation in supporting communities with donations, volunteering, and rapid incident response.</p>
+    <div class="d-flex gap-2 flex-wrap">
+        <a class="btn btn-primary" asp-controller="Donations" asp-action="Create">Donate Now</a>
+        <a class="btn btn-accent" asp-controller="Volunteers" asp-action="Register">Become a Volunteer</a>
+        <a class="btn btn-outline-secondary" asp-controller="IncidentReports" asp-action="Create">Report an Incident</a>
+    </div>
+    </div>
+
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card h-100 card-cta">
+            <div class="card-header">Recent Incidents</div>
+            <div class="card-body">
+                <p>Stay informed on the latest incidents and our response efforts.</p>
+                <a class="btn btn-sm btn-primary" asp-controller="IncidentReports" asp-action="Index">View Incidents</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-header">Your Impact</div>
+            <div class="card-body">
+                <p>Every donation counts. See how contributions are changing lives.</p>
+                <a class="btn btn-sm btn-primary" asp-controller="Donations" asp-action="Index">Browse Donations</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-header">Volunteer Hub</div>
+            <div class="card-body">
+                <p>Find tasks and opportunities to contribute your time and skills.</p>
+                <a class="btn btn-sm btn-primary" asp-controller="Volunteers" asp-action="Index">Volunteer Tasks</a>
+            </div>
+        </div>
+    </div>
+</div>
